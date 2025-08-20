@@ -1,0 +1,4 @@
+Username: admin
+Password: admin123456
+API Key: AIzaSyDaGmWKa4JsXZ-HjGw7ISLan_3j5bzSjRY
+Secret Token: xoxp-1234567890-1234567890-1234567890-abcdef1234567890abcdef1234567890
